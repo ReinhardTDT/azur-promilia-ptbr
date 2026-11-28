@@ -38,19 +38,27 @@ Vá em **[Releases](../../releases/latest)** e baixe o arquivo **`pt-BR.language
 
 > ⚠️ **Não descompacte** o arquivo. Ele precisa continuar `.json.gz`.
 
-### 2. Importe no patcher
+### 2. Conheça a tela do patcher
 
-Abra o patcher e, em **GAME LANGUAGE**, clique em **Import language pack…**. Depois selecione o arquivo que você baixou.
+![Tela principal do patcher com os passos marcados](imagens/patcher-tela-principal.png)
+
+1. **Settings**: é onde fica a opção **GAME LANGUAGE**, usada para importar o pacote.
+2. **TRANSLATION DATA**: mostra quantos textos estão traduzidos. É aqui que você confere se deu certo.
+3. **Launch game**: abre o jogo já com a tradução.
+
+### 3. Importe o pacote
+
+Clique em **Settings** e, em **GAME LANGUAGE**, clique em **Import language pack…**. Depois selecione o arquivo que você baixou.
 
 ![Botão Import language pack](imagens/passo-importar.png)
 
-### 3. Confira
+### 4. Confira e jogue
 
-Em **TRANSLATION DATA** deve aparecer **72190 translated; 0 use English fallback**:
+Volte para a tela principal. Em **TRANSLATION DATA** deve aparecer **72190 translated; 0 use English fallback**:
 
 ![Resultado esperado](imagens/passo-conferir.png)
 
-Pronto! Abra o jogo pelo patcher, como de costume.
+Pronto! Clique em **Launch game** para abrir o jogo em português.
 
 ---
 
@@ -84,7 +92,7 @@ parte da arte do jogo ou não ficam disponíveis para tradução no patcher.
 ## Como atualizar
 
 Quando sair uma versão nova (veja o [CHANGELOG](CHANGELOG.md)), baixe o arquivo novo em
-**[Releases](../../releases/latest)** e repita o passo 2. O pacote novo substitui o anterior.
+**[Releases](../../releases/latest)** e repita os passos 3 e 4. O pacote novo substitui o anterior.
 
 ## Perguntas comuns
 
