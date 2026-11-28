@@ -14,24 +14,126 @@ ao patch online. Você não precisa esperar a próxima atualização oficial.
 
 ---
 
-## Por que importar este pacote?
+## Índice
 
-No patch online, parte dos textos continuava em inglês, mesmo com "Português (Brasil)" selecionado.
+Primeira vez? Siga as etapas na ordem. Já joga com o patcher? Vá direto para a **Etapa 4**.
 
-![Por que alguns textos apareciam em inglês](imagens/por-que-ingles.png)
+1. [Baixe e instale o jogo (versão japonesa)](#etapa-1-baixe-e-instale-o-jogo-versão-japonesa)
+2. [Crie sua conta no jogo](#etapa-2-crie-sua-conta-no-jogo)
+3. [Instale o patcher da comunidade](#etapa-3-instale-o-patcher-da-comunidade)
+4. [Instale a tradução](#etapa-4-instale-a-tradução)
 
-O patcher só usa uma frase traduzida quando o inglês dela é **exatamente igual** ao da época da tradução.
-Quando o jogo ou o patcher atualiza e muda o inglês, mesmo que seja só um apóstrofo ou um espaço,
-a tradução deixa de valer e o inglês aparece no lugar.
-
-O pacote daqui é sempre ajustado ao inglês mais recente. Por isso fica 100% em português.
+Mais: [Por que importar este pacote?](#por-que-importar-este-pacote) ·
+[Como fica no jogo](#como-fica-no-jogo) · [Como atualizar](#como-atualizar) ·
+[Perguntas comuns](#perguntas-comuns)
 
 ---
 
-## Primeiro: instale o patcher da comunidade
+## Etapa 1: Baixe e instale o jogo (versão japonesa)
+
+> ⚠️ **Tem que ser a versão japonesa para PC**, distribuída pela **Yostar** no site oficial japonês.
+> O patcher e a tradução só funcionam com ela. Outras versões (como a chinesa) não servem.
+
+### Requisitos do PC
+
+| | Mínimo |
+|---|---|
+| Sistema | Windows 10 (64 bits) ou mais novo |
+| Memória | 16 GB de RAM |
+| Espaço livre | 120 GB ou mais (SSD recomendado) |
+| Vídeo | DirectX 11.1 ou mais novo |
+
+### A. Baixe o launcher oficial
+
+1. Abra a página de download do site oficial: **https://azurpromilia.jp/PCdownload**
+2. Clique no botão **「Windows版ランチャーをダウンロード」** (Baixar o launcher para Windows).
+3. Vai baixar o arquivo **`AZUPRO_JP_Gamelauncher-…-setup.exe`** (vai para a pasta **Downloads**).
+
+### B. Instale o launcher
+
+1. Abra o `AZUPRO_JP_Gamelauncher-…-setup.exe` que você baixou e siga a instalação.
+2. Se o Windows perguntar se o programa pode fazer alterações, clique em **Sim**.
+3. Ao terminar, aparece **「ランチャーのインストールが完了しました。」** (Instalação do launcher concluída).
+
+### C. Instale o jogo pelo launcher
+
+O launcher fica em japonês. Os botões são estes:
+
+| No launcher | Significa |
+|---|---|
+| **インストール先を選択してください** / **インストール先を変更** | Escolha / altere a pasta de instalação |
+| **インストール** | Instalar |
+| **ゲームをインストール中** / **リソースダウンロード中** | Instalando o jogo / baixando arquivos |
+| **更新** | Atualizar |
+| **スタート** | Iniciar o jogo |
+
+1. Abra o launcher e escolha a pasta de instalação. O padrão é **`C:\YostarGames\AZUPRO_JP`**.
+   Se trocar, **anote a pasta**, porque o patcher vai precisar dela na Etapa 3.
+2. Clique em **インストール** e espere o download terminar. São muitos GB, então pode demorar bastante.
+3. Quando aparecer **スタート**, o jogo está pronto.
+
+> Sempre que o jogo tiver atualização, o launcher mostra **更新**. Clique nele antes de jogar.
+
+---
+
+## Etapa 2: Crie sua conta no jogo
+
+A conta é criada **dentro do jogo**, na primeira vez que você abre. Clique em **スタート** no launcher.
+
+> Se você já instalou a tradução, estas telas aparecem em português. Se ainda não, aparecem em
+> japonês. Abaixo vai o nome em japonês e o significado de cada botão.
+
+### A. Aceite os termos
+
+Na primeira abertura aparecem os termos de uso.
+
+1. Marque as caixas **「利用規約 を確認しました」**, **「プライバシーポリシー を確認しました」** e as
+   demais que terminam em **確認しました** (li e concordo).
+2. Marque **「◯歳以上であることを確認しました」** (confirmo que tenho a idade mínima).
+3. Clique em **同意する** (Aceitar).
+
+### B. Escolha como entrar
+
+| No jogo | Significa |
+|---|---|
+| **Eメール** / **メールアドレス** | Entrar com e-mail (conta Yostar) |
+| **その他のログイン方法** | Outras formas de entrar (Google, X, Facebook, Steam, Amazon) |
+| **ゲスト** | Convidado (sem conta) |
+
+**Opção recomendada: conta Google** ⭐ (é a mais rápida)
+
+1. Clique em **その他のログイン方法** (Outras formas de entrar).
+2. Escolha **Google アカウント**.
+3. Faça login na sua conta Google na janela que abrir e autorize.
+4. Pronto: sua conta fica salva na Google e você entra nela de qualquer PC ou celular.
+
+**Opção com e-mail (conta Yostar)**
+
+1. Escolha **Eメール** e digite seu e-mail em **メールアドレス**.
+2. Clique em **送信** (Enviar). Chega um e-mail com um **認証コード** (código de verificação).
+   Se não chegar, olhe a caixa de spam.
+3. Digite o código e clique em **ログイン** (Entrar). Se for a primeira vez, a conta Yostar é criada nesse
+   momento.
+
+> ❌ **Evite entrar como ゲスト (Convidado).** Se você trocar de PC, reinstalar ou limpar os dados, perde
+> a conta. Se já entrou como convidado, vincule a conta depois, em **アカウント管理** (Gerenciar conta) →
+> **外部アカウント連携** (Vincular conta externa).
+
+### C. Primeiros ajustes
+
+- **生年月日設定** (Data de nascimento): digite sua data de nascimento. ⚠️ **Não dá para mudar depois.**
+  Ela define o limite de compras por mês.
+- **ニックネーム設定** (Apelido): de 2 a 16 caracteres (letras, números ou kana).
+- Clique em **ゲームを始める** (Iniciar jogo).
+
+Com a conta criada, feche o jogo e siga para a Etapa 3.
+
+---
+
+## Etapa 3: Instale o patcher da comunidade
 
 A tradução funciona **junto com o patcher da comunidade** (CPDD, de Lani27). Se você já usa o
-patcher, pule para [Como instalar a tradução](#como-instalar-a-tradução).
+patcher, pule para a [Etapa 4](#etapa-4-instale-a-tradução).
 
 > **Requisito:** a versão **japonesa para PC** do Azur Promilia (a pasta do jogo tem o arquivo
 > `AzurPromiliaJP.exe`).
@@ -71,7 +173,7 @@ dentro do próprio patcher. Não precisa baixar o `.exe` de novo.
 
 ---
 
-## Como instalar a tradução
+## Etapa 4: Instale a tradução
 
 ### 1. Baixe o pacote
 
@@ -145,6 +247,20 @@ Pronto! O jogo abre em português. 🎉
 
 ---
 
+## Por que importar este pacote?
+
+No patch online, parte dos textos continuava em inglês, mesmo com "Português (Brasil)" selecionado.
+
+![Por que alguns textos apareciam em inglês](imagens/por-que-ingles.png)
+
+O patcher só usa uma frase traduzida quando o inglês dela é **exatamente igual** ao da época da tradução.
+Quando o jogo ou o patcher atualiza e muda o inglês, mesmo que seja só um apóstrofo ou um espaço,
+a tradução deixa de valer e o inglês aparece no lugar.
+
+O pacote daqui é sempre ajustado ao inglês mais recente. Por isso fica 100% em português.
+
+---
+
 ## Como fica no jogo
 
 | | |
@@ -159,7 +275,7 @@ O português costuma ser bem maior que o japonês e o inglês, e vários botões
 **tamanho fixo**. A fonte do jogo não diminui sozinha para caber, então o texto estoura ou é cortado.
 
 Por isso, alguns textos de interface foram **abreviados de propósito** para caber, por exemplo:
-"Desbloq." (Desbloquear), "Info." (Informações), "Config." (Configurações), "Vel." (Velocidade),
+"Desbloq." (Desbloquear), "Info." (Informações), "Conhec." (Conhecimento), "Vel." (Velocidade),
 "Selecion.:" (Selecionado) e "Sede Fazenda" (Sede da Fazenda).
 
 📖 **[Veja a lista completa de abreviações e o que cada uma significa](ABREVIACOES.md)**
