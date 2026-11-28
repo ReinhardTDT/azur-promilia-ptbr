@@ -1,5 +1,13 @@
 # Novidades
 
+## 2026.11.28.12
+
+- Títulos de missão encurtados para caber no rastreador lateral (cerca de 36), por exemplo:
+  **Torre do Dragão Solar**, **Talismã do pessegueiro**, **Fortes do Vale: 1**, **Prólogo: O início**,
+  **No Vale dos Brotos**, **Ruínas sob o cristal**. Os títulos foram trocados também nas conquistas e nos eventos que os citam.
+- Objetivos de duelo mais curtos: **Vença X no Duelo Kibo**.
+- **Entre na sala** (era "Entre no interior da sala").
+
 ## 2026.11.28.11
 
 - Botões de ligar/desligar mostram **OFF / ON** (antes "Fechar / ON").
