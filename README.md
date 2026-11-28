@@ -72,7 +72,23 @@ Clique em **Update and launch** para aplicar a tradução e abrir o jogo.
 
 > Se clicar em **Cancel**, a tradução nova não é aplicada.
 
-Pronto! O jogo abre em português.
+### 7. Aguarde a aplicação da tradução
+
+Depois de clicar em **Update and launch**, o patcher começa a aplicar a tradução. Ele **reconstrói
+os arquivos de texto do jogo** no seu PC com o pacote novo.
+
+- ⏳ **Espere terminar.** Pode levar alguns minutos, conforme o seu PC.
+- ❌ **Não feche o patcher** e não abra o jogo por fora enquanto ele trabalha.
+- 📝 Dá para acompanhar o andamento no quadro **Patch journal**, do lado direito do patcher.
+- 🎮 Quando terminar, o patcher **abre o jogo sozinho**, já em português.
+
+Essa espera só acontece quando o pacote é novo, ou seja, na primeira vez depois de importar ou de
+uma atualização do jogo ou do patcher. Nas próximas vezes, o **Launch game** abre o jogo direto.
+
+> Se o processo for interrompido (por exemplo, se o PC desligar), abra o patcher de novo e clique em
+> **Recover interrupted patch**, no canto inferior esquerdo. Depois repita o passo 5.
+
+Pronto! O jogo abre em português. 🎉
 
 ---
 
@@ -106,7 +122,7 @@ parte da arte do jogo ou não ficam disponíveis para tradução no patcher.
 ## Como atualizar
 
 Quando sair uma versão nova (veja o [CHANGELOG](CHANGELOG.md)), baixe o arquivo novo em
-**[Releases](../../releases/latest)** e repita os passos 2 a 6. O pacote novo substitui o anterior.
+**[Releases](../../releases/latest)** e repita os passos 2 a 7. O pacote novo substitui o anterior.
 
 ## Perguntas comuns
 
