@@ -285,6 +285,20 @@ O jogo ou o patcher atualizou e mudou esses textos. Aguarde a próxima versão d
 Confira se o arquivo não foi descompactado nem renomeado e se o patcher está na versão mais recente.
 Se continuar, abra uma *Issue* aqui com um print do erro.
 
+**Aparece "AP-CATALOG – English data needs correcting" e quase tudo em inglês ("70639 use English fallback").**
+Os dados do patcher estão desatualizados para a versão do jogo que você tem. A data em **Data release**
+(embaixo de TRANSLATION DATA) mostra isso. Faça assim:
+
+1. Feche o jogo.
+2. No patcher, clique em **Check for updates** (à direita de TRANSLATION DATA) e espere terminar.
+   Se aparecer atualização do próprio patcher, clique em **Update and restart**.
+3. Importe o pacote de novo: **GAME LANGUAGE → Import language pack…**
+4. Confira se aparece **0 use English fallback** e abra o jogo com **Launch game → Update and launch**.
+
+Se o erro **AP-CATALOG** continuar depois disso, o problema é do patcher com a versão nova do jogo, e
+o nosso pacote não consegue resolver. Clique em **Copy error** e mande para o CPDD (autor do patcher)
+no Discord dele. Assim que ele corrigir, é só repetir os passos acima.
+
 **Quero voltar para o patch online.**
 No patcher, em **GAME LANGUAGE**, selecione de novo o **Português (Brasil)** online.
 
