@@ -1,5 +1,10 @@
 # Novidades
 
+## 2026.11.28.7
+
+- Relíquia **Luz Guardiã** (era "Luz que Afasta a Calamidade", que quebrava em duas linhas na vitrine).
+- Tutorial novo no início da página: como baixar o jogo (versão japonesa) e criar a conta Yostar (com Google ou e-mail).
+
 ## 2026.11.28.6
 
 - Menu inferior mais espaçado, com nomes mais curtos: **Jornada** (era "Registro") e **Heróis** (era "Personagem", que o jogo encolhia).
