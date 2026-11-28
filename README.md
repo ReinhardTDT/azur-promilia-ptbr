@@ -28,9 +28,50 @@ O pacote daqui é sempre ajustado ao inglês mais recente. Por isso fica 100% em
 
 ---
 
-## Como instalar
+## Primeiro: instale o patcher da comunidade
 
-**Antes:** tenha o patcher instalado e funcionando (siga o tutorial do repositório do patcher, linkado acima).
+A tradução funciona **junto com o patcher da comunidade** (CPDD, de Lani27). Se você já usa o
+patcher, pule para [Como instalar a tradução](#como-instalar-a-tradução).
+
+> **Requisito:** a versão **japonesa para PC** do Azur Promilia (a pasta do jogo tem o arquivo
+> `AzurPromiliaJP.exe`).
+
+### A. Baixe o patcher
+
+1. Abra a página de downloads do patcher:
+   **https://github.com/Lani27/azur-promilia-english-patch/releases**
+2. Procure a versão chamada **"Patcher 0.6.x"**, marcada como **Latest**. Hoje é a
+   [Patcher 0.6.13](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.13).
+3. Role até a parte **Assets** e clique em **`AzurPromiliaEnglish.exe`** para baixar.
+   - Link direto da versão atual:
+     [AzurPromiliaEnglish.exe (v0.6.13)](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.13/AzurPromiliaEnglish.exe)
+   - ⚠️ **Não** baixe os arquivos "Source code". Eles não servem para jogar.
+4. Salve o `.exe` em uma pasta fácil de achar (por exemplo, a Área de trabalho).
+
+> Ao abrir pela primeira vez, o Windows pode mostrar **"O Windows protegeu o computador"**, porque
+> o programa é da comunidade. Clique em **Mais informações → Executar assim mesmo**.
+
+### B. Prepare o jogo
+
+1. Abra o **launcher oficial** do jogo e instale qualquer atualização pendente.
+2. **Feche o jogo e o launcher oficial** antes de usar o patcher.
+
+### C. Mostre ao patcher onde está o jogo
+
+Abra o `AzurPromiliaEnglish.exe`. Em **GAME LOCATION**, clique em **Auto-detect** para ele achar a
+pasta sozinho. Se não achar, clique em **Browse folders…** e escolha a pasta que tem o
+`AzurPromiliaJP.exe` (normalmente `C:\YostarGames\AZUPRO_JP`).
+
+![Clique em Auto-detect ou Browse folders](imagens/passo-pasta-jogo.png)
+
+### D. Mantenha o patcher atualizado
+
+Quando sair uma versão nova do patcher, clique em **Check for updates → Update and restart**,
+dentro do próprio patcher. Não precisa baixar o `.exe` de novo.
+
+---
+
+## Como instalar a tradução
 
 ### 1. Baixe o pacote
 
