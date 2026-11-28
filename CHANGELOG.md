@@ -1,5 +1,10 @@
 # Novidades
 
+## 2026.11.28.11
+
+- Botões de ligar/desligar mostram **OFF / ON** (antes "Fechar / ON").
+- Fazenda: **Pegar sementes automaticamente** (o texto antigo encostava no botão).
+
 ## 2026.11.28.10
 
 - Títulos de história longos encurtados para caber nos cards de meta (ex.: **Sob nuvens de tempestade**,
