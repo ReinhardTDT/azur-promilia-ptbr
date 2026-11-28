@@ -58,7 +58,16 @@ Volte para a tela principal. Em **TRANSLATION DATA** deve aparecer **72190 trans
 
 ![Resultado esperado](imagens/passo-conferir.png)
 
-Pronto! Clique em **Launch game** para abrir o jogo em português.
+### 5. Abra o jogo
+
+Clique em **Launch game**. Na primeira vez depois de importar, o patcher mostra a janela
+**"Translation update ready"**. Clique em **Update and launch** para aplicar a tradução e abrir o jogo.
+
+<!-- PRINT-UPDATE-AND-LAUNCH -->
+
+> Se clicar em **Cancel**, a tradução nova não é aplicada.
+
+Pronto! O jogo abre em português.
 
 ---
 
@@ -92,7 +101,7 @@ parte da arte do jogo ou não ficam disponíveis para tradução no patcher.
 ## Como atualizar
 
 Quando sair uma versão nova (veja o [CHANGELOG](CHANGELOG.md)), baixe o arquivo novo em
-**[Releases](../../releases/latest)** e repita os passos 3 e 4. O pacote novo substitui o anterior.
+**[Releases](../../releases/latest)** e repita os passos 3 a 5. O pacote novo substitui o anterior.
 
 ## Perguntas comuns
 
