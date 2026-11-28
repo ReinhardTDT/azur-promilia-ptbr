@@ -1,5 +1,12 @@
 # Novidades
 
+## 2026.11.28.10
+
+- Títulos de história longos encurtados para caber nos cards de meta (ex.: **Sob nuvens de tempestade**,
+  **A guardiã e o rato ladrão**, **Cuidando da floresta**, **A estrela prometida**).
+- Status mais curtos: **Em curso** (era "Em andamento") e **Obtido** (era "Resgatado").
+- Evento de Conhecimento Estelar: **Conhec. Estelar atual** não estoura mais a faixa.
+
 ## 2026.11.28.9
 
 - Metas de história mais curtas: **Concluir "Nome da história"** (era "Conclua a história (secundária) …", que estourava o card).
