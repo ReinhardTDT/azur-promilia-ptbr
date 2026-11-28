@@ -1,10 +1,14 @@
 # Novidades
 
+## 2026.11.28.4
+
+- Banner "Névoa Florida" (era "Flores no Coração", que ainda era cortado).
+
 ## 2026.11.28.3
 
 - Abas da loja e títulos que o jogo cortava ficaram mais curtos:
   **Destaques** (era "Itens estelares selecionados"), **Troca Astral** (era "Troca de Órbita Estelar"),
-  **Flores no Coração** (era "Névoa de Flores no Coração") e **Pacto Florido** (era "Pacto do Pessegueiro").
+  **Flores no Coração** (era "Névoa de Flores no Coração"; trocado por "Névoa Florida" na 2026.11.28.4) e **Pacto Florido** (era "Pacto do Pessegueiro").
 - Tipos de Observação (gacha) sem a palavra "Observação", que não cabia no selo e no título:
   **Padrão**, **Permanente**, **Primordial**, **Corda Estelar**, **Coração Unido** e **Memórias**.
 
