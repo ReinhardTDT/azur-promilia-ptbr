@@ -1,5 +1,9 @@
 # Novidades
 
+## 2026.11.28.6
+
+- Menu inferior mais espaçado, com nomes mais curtos: **Jornada** (era "Registro") e **Heróis** (era "Personagem", que o jogo encolhia).
+
 ## 2026.11.28.5
 
 - Menu inferior com nomes mais diretos: **Gacha** (era "Observação"), **Diárias** (era "Atividade"),
