@@ -37,7 +37,8 @@ ninguém ficar em dúvida sobre o que cada um quer dizer.
 | **Atq.** | Ataque | "Atq. de Esquiva", "Atq. de Perseguição" |
 | **Hab.** / **hab.** | Habilidade | "Hab. Ápice Estelar", "Nova hab.", "Trocar hab." |
 | **Resist.** | Resistência | "Resist. a Trevas", "Resist. à Natureza" |
-| **Recup.** | Recuperação | "Vel. de Recup. da Quebra" |
+| **Recup.** | Recuperação | "Vel. de Recup. da Quebra", "Amp. Recup. Energia" |
+| **Amp.** | Amplificação | "Amp. Dano de Fogo", "Amp. Recup. Energia" |
 | **Durab.** | Durabilidade | "Durab. de Quebra" |
 | **Atrib.** | Atributos | "Atrib. base", "Atrib. avançados" |
 | **invoc.** / **Invoc.** | Invocação | "Gaiola de Pedra (invoc.)", "Invoc. inimiga" |
@@ -69,6 +70,7 @@ ninguém ficar em dúvida sobre o que cada um quer dizer.
 | **Desenv.** / **desenv.** | Desenvolvimento (crescimento) | "Desenv. Kibo", "Materiais de desenv." |
 | **Indef.** | Indefinido (ainda não definido) | "[Indef.]" |
 | **Cont.** | Continua | "Cont." |
+| **Recom.** | Recomendado | Botão com o polegar, selos e abas da loja |
 
 ## Fazenda e Kibos
 
@@ -109,7 +111,7 @@ cabe no espaço:
 |---|---|---|
 | **Sede Fazenda** | Sede da Fazenda | Menu inferior da Fazenda |
 | **Sair** | Sair da Fazenda | Menu inferior da Fazenda |
-| **Pôr tudo** | Colocar tudo / adicionar em lote | Botão redondo de adicionar em lote |
+| **Tudo** | Colocar tudo / adicionar em lote | Botão redondo de adicionar em lote |
 | **Títulos** | Selecionar título | Tela de títulos |
 | **Quebra** | Valor de Quebra | Atributos do personagem |
 | **Porte** | Tipo de corpo / porte físico | Ficha do Kibo |

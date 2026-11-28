@@ -1,5 +1,13 @@
 # Novidades
 
+## 2026.11.28.13
+
+- Atributos que se sobrepunham ficaram mais curtos: **Amp. Dano de Fogo** (e os outros elementos), **Amp. Recup. Energia**,
+  **Redução de Recarga %**, **Aumento de Cura**, **Guarda Firme** e **Dano Perfurante**.
+- Dicas da tela de carregamento reescritas mais curtas (9 dicas), para não saírem da tela.
+- Botão com o polegar: **Recom.** (antes "Recomendado", que quebrava letra por letra).
+- Botão redondo de adicionar em lote: **Tudo** (antes "Pôr tudo").
+
 ## 2026.11.28.12
 
 - Títulos de missão encurtados para caber no rastreador lateral (cerca de 36), por exemplo:
