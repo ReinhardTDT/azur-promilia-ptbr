@@ -16,10 +16,10 @@ ao patch online. Você não precisa esperar a próxima atualização oficial.
 
 ## Índice
 
-Primeira vez? Siga as etapas na ordem. Já joga com o patcher? Vá direto para a **Etapa 4**.
+Primeira vez? Siga as etapas na ordem. **Não precisa saber japonês.** Já joga com o patcher? Vá direto para a **Etapa 4**.
 
 1. [Baixe e instale o jogo (versão japonesa)](#etapa-1-baixe-e-instale-o-jogo-versão-japonesa)
-2. [Crie sua conta no jogo](#etapa-2-crie-sua-conta-no-jogo)
+2. [Crie sua conta Yostar](#etapa-2-crie-sua-conta-yostar)
 3. [Instale o patcher da comunidade](#etapa-3-instale-o-patcher-da-comunidade)
 4. [Instale a tradução](#etapa-4-instale-a-tradução)
 
@@ -31,8 +31,11 @@ Mais: [Por que importar este pacote?](#por-que-importar-este-pacote) ·
 
 ## Etapa 1: Baixe e instale o jogo (versão japonesa)
 
-> ⚠️ **Tem que ser a versão japonesa para PC**, distribuída pela **Yostar** no site oficial japonês.
-> O patcher e a tradução só funcionam com ela. Outras versões (como a chinesa) não servem.
+> ⚠️ **Tem que ser a versão japonesa para PC**, da **Yostar**. O patcher e a tradução só funcionam
+> com ela.
+
+> 💡 **Dica:** os sites oficiais estão em japonês. No Chrome ou no Edge, clique com o **botão direito**
+> em qualquer parte da página e escolha **Traduzir para o português**.
 
 ### Requisitos do PC
 
@@ -45,88 +48,65 @@ Mais: [Por que importar este pacote?](#por-que-importar-este-pacote) ·
 
 ### A. Baixe o launcher oficial
 
-1. Abra a página de download do site oficial: **https://azurpromilia.jp/PCdownload**
-2. Clique no botão **「Windows版ランチャーをダウンロード」** (Baixar o launcher para Windows).
-3. Vai baixar o arquivo **`AZUPRO_JP_Gamelauncher-…-setup.exe`** (vai para a pasta **Downloads**).
+👉 **[Baixar o launcher oficial (link direto da Yostar)](https://launcher-pkg-azupro-jp.yo-star.com/install_pkg/game_launcher/AZUPRO_JP/AZUPRO_JP_Gamelauncher-1.8.1-setup.exe)**
 
-### B. Instale o launcher
+O arquivo `AZUPRO_JP_Gamelauncher-…-setup.exe` vai para a pasta **Downloads**.
 
-1. Abra o `AZUPRO_JP_Gamelauncher-…-setup.exe` que você baixou e siga a instalação.
-2. Se o Windows perguntar se o programa pode fazer alterações, clique em **Sim**.
-3. Ao terminar, aparece **「ランチャーのインストールが完了しました。」** (Instalação do launcher concluída).
+> Se o link não funcionar (por exemplo, depois de uma atualização do launcher), baixe pela página
+> oficial: **https://azurpromilia.jp/PCdownload**. É o botão grande no meio da página.
 
-### C. Instale o jogo pelo launcher
+### B. Instale o launcher e o jogo
 
-O launcher fica em japonês. Os botões são estes:
+1. Abra o arquivo que você baixou e siga a instalação. Se o Windows perguntar se o programa pode
+   fazer alterações, clique em **Sim**.
+2. Abra o launcher. Na primeira vez ele pede a **pasta de instalação** do jogo.
+   O padrão é **`C:\YostarGames\AZUPRO_JP`**. Se trocar, **anote a pasta**: o patcher vai precisar dela.
+3. Clique no botão para **instalar** e espere o download terminar. São muitos GB, então pode demorar
+   bastante. Não feche o launcher no meio.
+4. Quando terminar, o mesmo botão vira o de **iniciar** o jogo.
 
-| No launcher | Significa |
-|---|---|
-| **インストール先を選択してください** / **インストール先を変更** | Escolha / altere a pasta de instalação |
-| **インストール** | Instalar |
-| **ゲームをインストール中** / **リソースダウンロード中** | Instalando o jogo / baixando arquivos |
-| **更新** | Atualizar |
-| **スタート** | Iniciar o jogo |
-
-1. Abra o launcher e escolha a pasta de instalação. O padrão é **`C:\YostarGames\AZUPRO_JP`**.
-   Se trocar, **anote a pasta**, porque o patcher vai precisar dela na Etapa 3.
-2. Clique em **インストール** e espere o download terminar. São muitos GB, então pode demorar bastante.
-3. Quando aparecer **スタート**, o jogo está pronto.
-
-> Sempre que o jogo tiver atualização, o launcher mostra **更新**. Clique nele antes de jogar.
+> Sempre que sair atualização do jogo, o launcher avisa e mostra o botão de **atualizar**. Atualize
+> antes de jogar.
 
 ---
 
-## Etapa 2: Crie sua conta no jogo
+## Etapa 2: Crie sua conta Yostar
 
-A conta é criada **dentro do jogo**, na primeira vez que você abre. Clique em **スタート** no launcher.
+Você cria a conta **no site da Yostar** e depois usa a mesma conta para entrar no jogo.
 
-> Se você já instalou a tradução, estas telas aparecem em português. Se ainda não, aparecem em
-> japonês. Abaixo vai o nome em japonês e o significado de cada botão.
+👉 **[Criar conta na Yostar](https://account.yostar.co.jp/login)**
 
-### A. Aceite os termos
+![Página de conta da Yostar](imagens/passo-conta-yostar.png)
 
-Na primeira abertura aparecem os termos de uso.
+### Opção recomendada: com a sua conta Google ⭐
 
-1. Marque as caixas **「利用規約 を確認しました」**, **「プライバシーポリシー を確認しました」** e as
-   demais que terminam em **確認しました** (li e concordo).
-2. Marque **「◯歳以上であることを確認しました」** (confirmo que tenho a idade mínima).
-3. Clique em **同意する** (Aceitar).
+1. Abra o link acima.
+2. Marque a **caixinha dos termos de uso** (a que fica logo acima do botão preto grande).
+3. Clique no **ícone do Google**, embaixo de tudo.
+4. Escolha a sua conta Google e autorize. Pronto, a conta Yostar está criada.
 
-### B. Escolha como entrar
+### Opção com e-mail
 
-| No jogo | Significa |
-|---|---|
-| **Eメール** / **メールアドレス** | Entrar com e-mail (conta Yostar) |
-| **その他のログイン方法** | Outras formas de entrar (Google, X, Facebook, Steam, Amazon) |
-| **ゲスト** | Convidado (sem conta) |
+1. No primeiro campo, digite o seu **e-mail**.
+2. Clique em **enviar código**, à direita do segundo campo. Chega um e-mail com um **código de
+   verificação** (se não aparecer, olhe o spam).
+3. Digite o código no segundo campo.
+4. Marque a caixinha dos **termos de uso**.
+5. Clique no botão preto grande (**registrar e entrar**).
 
-**Opção recomendada: conta Google** ⭐ (é a mais rápida)
+### Ao abrir o jogo pela primeira vez
 
-1. Clique em **その他のログイン方法** (Outras formas de entrar).
-2. Escolha **Google アカウント**.
-3. Faça login na sua conta Google na janela que abrir e autorize.
-4. Pronto: sua conta fica salva na Google e você entra nela de qualquer PC ou celular.
+Depois de instalar a tradução (Etapas 3 e 4), as telas de login já aparecem em **português**:
 
-**Opção com e-mail (conta Yostar)**
+1. Aceite os termos de uso e confirme a idade.
+2. Entre **com a mesma forma que você usou no site**:
+   - Google: **Outras formas de entrar** → **Conta Google**.
+   - E-mail: **E-mail** → digite o e-mail → **Enviar** → digite o código → **Entrar**.
+3. Escolha a **data de nascimento**. ⚠️ **Não dá para mudar depois**, e ela define o limite de compras
+   por mês.
+4. Escolha um **apelido** (2 a 16 caracteres) e clique em **Iniciar jogo**.
 
-1. Escolha **Eメール** e digite seu e-mail em **メールアドレス**.
-2. Clique em **送信** (Enviar). Chega um e-mail com um **認証コード** (código de verificação).
-   Se não chegar, olhe a caixa de spam.
-3. Digite o código e clique em **ログイン** (Entrar). Se for a primeira vez, a conta Yostar é criada nesse
-   momento.
-
-> ❌ **Evite entrar como ゲスト (Convidado).** Se você trocar de PC, reinstalar ou limpar os dados, perde
-> a conta. Se já entrou como convidado, vincule a conta depois, em **アカウント管理** (Gerenciar conta) →
-> **外部アカウント連携** (Vincular conta externa).
-
-### C. Primeiros ajustes
-
-- **生年月日設定** (Data de nascimento): digite sua data de nascimento. ⚠️ **Não dá para mudar depois.**
-  Ela define o limite de compras por mês.
-- **ニックネーム設定** (Apelido): de 2 a 16 caracteres (letras, números ou kana).
-- Clique em **ゲームを始める** (Iniciar jogo).
-
-Com a conta criada, feche o jogo e siga para a Etapa 3.
+> ❌ **Não entre como Convidado.** Se trocar de PC, reinstalar ou limpar os dados, a conta se perde.
 
 ---
 
