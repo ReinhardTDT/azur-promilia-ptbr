@@ -1,5 +1,11 @@
 # Novidades
 
+## 2026.11.28.2
+
+- Botões que o jogo cortava agora usam palavras mais curtas: **Soltar** (era "Despe"),
+  **Ordenar** (era "Organi") e **Resgatar** (era "Clique para res").
+- Nova página com todas as [abreviações usadas na tradução](ABREVIACOES.md).
+
 ## 2026.11.28
 
 - Tradução completa: 72.190 textos (0 em inglês).

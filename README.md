@@ -73,8 +73,8 @@ Por isso, alguns textos de interface foram **abreviados de propósito** para cab
 
 📖 **[Veja a lista completa de abreviações e o que cada uma significa](ABREVIACOES.md)**
 
-Mesmo assim, alguns poucos lugares ainda cortam o texto, porque o espaço é pequeno demais até para
-a versão curta (ex.: "Despe", "Organi"). Isso é limite do layout do jogo, não erro de tradução.
+Se algum botão ainda cortar o texto, é limite do layout do jogo, não erro de tradução. Abra uma
+*Issue* com um print que a gente encurta na próxima versão.
 
 Alguns textos pequenos continuam em inglês (ex.: "MORE", "BATTLE SKILL", "BIRTHDAY") porque fazem
 parte da arte do jogo ou não ficam disponíveis para tradução no patcher.

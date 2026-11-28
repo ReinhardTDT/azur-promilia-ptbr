@@ -119,15 +119,15 @@ cabe no espaço:
 
 ---
 
-## Textos que o jogo ainda corta
+## Botões que o jogo cortava (corrigidos)
 
-Em alguns botões, o espaço é tão pequeno que nem a versão curta cabe, e o próprio jogo corta o
-final da palavra. Exemplos:
+Em alguns botões o espaço é tão pequeno que o jogo cortava o final da palavra. A partir da versão
+2026.11.28.2, eles usam uma palavra mais curta:
 
-| Aparece | Palavra completa |
-|---|---|
-| "Despe" | Despedir-se (soltar o Kibo) |
-| "Organi" | Organizar |
-| "Clique para res" | Clique para resgatar |
+| Antes (cortado) | Agora | Onde aparece |
+|---|---|---|
+| "Despe" (Despedir-se) | **Soltar** | Abrigo de Kibos: soltar o Kibo |
+| "Organi" (Organizar) | **Ordenar** | Abrigo de Kibos |
+| "Clique para res" (Clique para resgatar) | **Resgatar** | Config. → Conta → Código de resgate |
 
-Isso é limite do layout do jogo, não erro de tradução.
+Se ainda aparecer algum texto cortado, abra uma *Issue* com um print.
