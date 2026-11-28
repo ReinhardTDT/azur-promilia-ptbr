@@ -68,7 +68,7 @@ Clique em **Launch game**, no canto inferior direito.
 Na primeira vez depois de importar, o patcher mostra a janela **"Translation update ready"**.
 Clique em **Update and launch** para aplicar a tradução e abrir o jogo.
 
-<!-- PRINT-UPDATE-AND-LAUNCH -->
+![Clique em Update and launch](imagens/passo-update-and-launch.png)
 
 > Se clicar em **Cancel**, a tradução nova não é aplicada.
 
