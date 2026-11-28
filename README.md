@@ -74,8 +74,8 @@ Por isso, alguns textos de interface foram **abreviados de propósito** para cab
 Mesmo assim, alguns poucos lugares ainda cortam o texto, porque o espaço é pequeno demais até para
 a versão curta (ex.: "Despe", "Organi"). Isso é limite do layout do jogo, não erro de tradução.
 
-Também há alguns textos em inglês que fazem parte das **imagens** do jogo (ex.: "MORE", "BATTLE SKILL",
-"BIRTHDAY"). Esses não são texto editável e não dá para traduzir pelo patcher.
+Alguns textos pequenos continuam em inglês (ex.: "MORE", "BATTLE SKILL", "BIRTHDAY") porque fazem
+parte da arte do jogo ou não ficam disponíveis para tradução no patcher.
 
 ---
 
