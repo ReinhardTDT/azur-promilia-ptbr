@@ -1,5 +1,11 @@
 # Novidades
 
+## 2026.11.28.14
+
+- Tela de resultado da batalha: **/Resultado** (antes "/Acerto").
+- Objetivos de tempo mais curtos: **Vença com ao menos 3 minutos restantes** (e 4 e 6 minutos), que saíam da tela.
+- Botão do selo de conquista: **Recompensa** (antes "Recompensa de conquista", que estourava).
+
 ## 2026.11.28.13
 
 - Atributos que se sobrepunham ficaram mais curtos: **Amp. Dano de Fogo** (e os outros elementos), **Amp. Recup. Energia**,
