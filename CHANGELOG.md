@@ -1,5 +1,15 @@
 # Novidades
 
+## 2026.11.28.5
+
+- Menu inferior com nomes mais diretos: **Gacha** (era "Observação"), **Diárias** (era "Atividade"),
+  **Equipe** (era "Formação") e **Passe** (era "Crônicas"; o nome completo virou "Passe de Promilia").
+- Configurações: o título agora aparece por extenso, **Configurações**, e a primeira aba virou **Opções**.
+- Botões redondos de confirmar mostram **OK**, porque "Confirmar" quebrava em duas linhas.
+- Perfil: **Fazenda** (era "Nv. Fazenda", cortado) e **Conhec. Estelar** (sobrepunha o nível).
+- **Poder Elo** (era "Poder de Elo", que sobrepunha o número).
+- Títulos do jogador não grudam mais no nome (ex.: "Em Jornada Estelar" em vez de "Em JornadaEstelar").
+
 ## 2026.11.28.4
 
 - Banner "Névoa Florida" (era "Flores no Coração", que ainda era cortado).

@@ -15,6 +15,7 @@ ninguém ficar em dúvida sobre o que cada um quer dizer.
 | Abreviação | Significa | Exemplo no jogo |
 |---|---|---|
 | **Nv.** | Nível | "Nv. de Laço", "Passaporte de Expansão Nv. 40" |
+| **Conhec.** | Conhecimento | "Conhec. Estelar" (perfil) |
 | **Máx.** / **máx.** | Máximo | "HP Máx.", "Nv. Máx.", "Compra mín./máx." |
 | **MÁX.** | Máximo (botão) | "Toque no botão MÁX." |
 | **mín.** | Mínimo | "Produção mín./máx." |
@@ -83,7 +84,7 @@ ninguém ficar em dúvida sobre o que cada um quer dizer.
 
 | Abreviação | Significa | Exemplo no jogo |
 |---|---|---|
-| **Config.** / **config.** | Configurações | "Config.", "Config. de áudio" |
+| **Config.** / **config.** | Configurações | "Config. de áudio" (o título da tela agora aparece por extenso: "Configurações") |
 | **Info.** / **info.** | Informações | "Info. do inimigo", "Ver info." |
 | **Selecion.:** | Selecionado(s) | "Selecion.:" |
 | **Predef.** / **predef.** | Predefinição | "Predef. de Formação", "Salvar predef." |
@@ -128,6 +129,6 @@ Em alguns botões o espaço é tão pequeno que o jogo cortava o final da palavr
 |---|---|---|
 | "Despe" (Despedir-se) | **Soltar** | Abrigo de Kibos: soltar o Kibo |
 | "Organi" (Organizar) | **Ordenar** | Abrigo de Kibos |
-| "Clique para res" (Clique para resgatar) | **Resgatar** | Config. → Conta → Código de resgate |
+| "Clique para res" (Clique para resgatar) | **Resgatar** | Configurações → Conta → Código de resgate |
 
 Se ainda aparecer algum texto cortado, abra uma *Issue* com um print.
