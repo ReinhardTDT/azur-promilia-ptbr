@@ -77,7 +77,18 @@ dentro do próprio patcher. Não precisa baixar o `.exe` de novo.
 
 Vá em **[Releases](../../releases/latest)** e baixe o arquivo **`pt-BR.language-pack.json.gz`**.
 
-> ⚠️ **Não descompacte** o arquivo. Ele precisa continuar `.json.gz`.
+O navegador salva o arquivo na pasta **Downloads** do Windows (em alguns PCs ela se chama
+**Transferências**). Para achar: abra o **Explorador de Arquivos** (tecla **Windows + E**) e clique
+em **Downloads**, na lateral esquerda. O arquivo aparece lá, em **Hoje**:
+
+![O arquivo baixado na pasta Downloads](imagens/passo-arquivo-baixado.png)
+
+> ⚠️ **Não abra e não descompacte** o arquivo. Se você tem WinRAR ou 7-Zip, o ícone dele pode
+> aparecer no arquivo, mas é só o ícone. **Não clique duas vezes nem extraia.** Ele precisa continuar
+> `.json.gz`, porque é esse arquivo que o patcher importa.
+>
+> Se você escolheu outra pasta na hora de baixar, lembre qual foi: no passo 3 você vai procurar o
+> arquivo nela.
 
 ### 2. Abra as configurações do patcher
 
@@ -87,7 +98,8 @@ Abra o patcher e clique em **Settings**, no canto superior direito.
 
 ### 3. Importe o pacote
 
-Em **GAME LANGUAGE**, clique em **Import language pack…** e selecione o arquivo que você baixou.
+Em **GAME LANGUAGE**, clique em **Import language pack…**. Na janela que abrir, vá até a pasta
+**Downloads** (na lateral esquerda), selecione o **`pt-BR.language-pack.json.gz`** e clique em **Abrir**.
 
 ![Clique em Import language pack](imagens/passo-importar.png)
 
