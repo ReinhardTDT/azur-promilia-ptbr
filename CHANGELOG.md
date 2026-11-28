@@ -1,5 +1,9 @@
 # Novidades
 
+## 2026.11.28.9
+
+- Metas de história mais curtas: **Concluir "Nome da história"** (era "Conclua a história (secundária) …", que estourava o card).
+
 ## 2026.11.28.8
 
 - Tela e botão de personagens voltam a se chamar **Personagens** (era "Heróis").
