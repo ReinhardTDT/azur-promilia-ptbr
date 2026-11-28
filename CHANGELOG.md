@@ -1,5 +1,9 @@
 # Novidades
 
+## 2026.11.28.8
+
+- Tela e botão de personagens voltam a se chamar **Personagens** (era "Heróis").
+
 ## 2026.11.28.7
 
 - Relíquia **Luz Guardiã** (era "Luz que Afasta a Calamidade", que quebrava em duas linhas na vitrine).
