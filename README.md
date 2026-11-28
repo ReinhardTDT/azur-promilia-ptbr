@@ -38,30 +38,35 @@ Vá em **[Releases](../../releases/latest)** e baixe o arquivo **`pt-BR.language
 
 > ⚠️ **Não descompacte** o arquivo. Ele precisa continuar `.json.gz`.
 
-### 2. Conheça a tela do patcher
+### 2. Abra as configurações do patcher
 
-![Tela principal do patcher com os passos marcados](imagens/patcher-tela-principal.png)
+Abra o patcher e clique em **Settings**, no canto superior direito.
 
-1. **Settings**: é onde fica a opção **GAME LANGUAGE**, usada para importar o pacote.
-2. **TRANSLATION DATA**: mostra quantos textos estão traduzidos. É aqui que você confere se deu certo.
-3. **Launch game**: abre o jogo já com a tradução.
+![Clique em Settings](imagens/passo-settings.png)
 
 ### 3. Importe o pacote
 
-Clique em **Settings** e, em **GAME LANGUAGE**, clique em **Import language pack…**. Depois selecione o arquivo que você baixou.
+Em **GAME LANGUAGE**, clique em **Import language pack…** e selecione o arquivo que você baixou.
 
-![Botão Import language pack](imagens/passo-importar.png)
+![Clique em Import language pack](imagens/passo-importar.png)
 
-### 4. Confira e jogue
+### 4. Confira se deu certo
 
-Volte para a tela principal. Em **TRANSLATION DATA** deve aparecer **72190 translated; 0 use English fallback**:
+Volte para a tela principal do patcher. Em **TRANSLATION DATA** deve aparecer
+**72190 translated; 0 use English fallback**.
 
-![Resultado esperado](imagens/passo-conferir.png)
+![Confira o TRANSLATION DATA](imagens/passo-translation-data.png)
 
 ### 5. Abra o jogo
 
-Clique em **Launch game**. Na primeira vez depois de importar, o patcher mostra a janela
-**"Translation update ready"**. Clique em **Update and launch** para aplicar a tradução e abrir o jogo.
+Clique em **Launch game**, no canto inferior direito.
+
+![Clique em Launch game](imagens/passo-launch.png)
+
+### 6. Confirme a atualização
+
+Na primeira vez depois de importar, o patcher mostra a janela **"Translation update ready"**.
+Clique em **Update and launch** para aplicar a tradução e abrir o jogo.
 
 <!-- PRINT-UPDATE-AND-LAUNCH -->
 
@@ -101,7 +106,7 @@ parte da arte do jogo ou não ficam disponíveis para tradução no patcher.
 ## Como atualizar
 
 Quando sair uma versão nova (veja o [CHANGELOG](CHANGELOG.md)), baixe o arquivo novo em
-**[Releases](../../releases/latest)** e repita os passos 3 a 5. O pacote novo substitui o anterior.
+**[Releases](../../releases/latest)** e repita os passos 2 a 6. O pacote novo substitui o anterior.
 
 ## Perguntas comuns
 
