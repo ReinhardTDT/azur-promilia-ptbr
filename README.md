@@ -46,11 +46,9 @@ Abra o patcher e, em **GAME LANGUAGE**, clique em **Import language pack…**. D
 
 ### 3. Confira
 
-Em **TRANSLATION DATA** deve aparecer:
+Em **TRANSLATION DATA** deve aparecer **72190 translated; 0 use English fallback**:
 
-```
-Português (Brasil) ready: 72190 translated; 0 use English fallback
-```
+![Resultado esperado](imagens/passo-conferir.png)
 
 Pronto! Abra o jogo pelo patcher, como de costume.
 
