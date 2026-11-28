@@ -76,14 +76,14 @@ Você cria a conta **no site da Yostar** e depois usa a mesma conta para entrar 
 
 👉 **[Criar conta na Yostar](https://account.yostar.co.jp/login)**
 
-![Página de conta da Yostar](imagens/passo-conta-yostar.png)
-
 ### Opção recomendada: com a sua conta Google ⭐
 
-1. Abra o link acima.
-2. Marque a **caixinha dos termos de uso** (a que fica logo acima do botão preto grande).
-3. Clique no **ícone do Google**, embaixo de tudo.
+1. Abra o link acima. Se a página vier em japonês, clique com o botão direito → **Traduzir para o português**.
+2. Marque a **caixinha dos termos de uso** (①).
+3. Clique no **ícone do Google** (②), embaixo de tudo.
 4. Escolha a sua conta Google e autorize. Pronto, a conta Yostar está criada.
+
+![Página de conta da Yostar: marque os termos e clique no Google](imagens/passo-conta-yostar.png)
 
 ### Opção com e-mail
 
