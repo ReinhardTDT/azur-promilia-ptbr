@@ -54,6 +54,31 @@ Pronto! Abra o jogo pelo patcher, como de costume.
 
 ---
 
+## Como fica no jogo
+
+| | |
+|---|---|
+| ![Tela de personagem](imagens/tela-personagem.jpg) | ![Perfil da personagem](imagens/tela-perfil.jpg) |
+| ![Bênção Estelar](imagens/tela-bencao.jpg) | ![Abrigo de Kibos](imagens/tela-kibos.jpg) |
+| ![Configurações de controle](imagens/tela-config.jpg) | ![Configurações da conta](imagens/tela-conta.jpg) |
+
+### Sobre textos abreviados
+
+O português costuma ser bem maior que o japonês e o inglês, e vários botões e campos do jogo têm
+**tamanho fixo**. A fonte do jogo não diminui sozinha para caber, então o texto estoura ou é cortado.
+
+Por isso, alguns textos de interface foram **abreviados de propósito** para caber, por exemplo:
+"Desbloq." (Desbloquear), "Info." (Informações), "Config." (Configurações), "Vel." (Velocidade),
+"Selecion.:" (Selecionado) e "Sede Fazenda" (Sede da Fazenda).
+
+Mesmo assim, alguns poucos lugares ainda cortam o texto, porque o espaço é pequeno demais até para
+a versão curta (ex.: "Despe", "Organi"). Isso é limite do layout do jogo, não erro de tradução.
+
+Também há alguns textos em inglês que fazem parte das **imagens** do jogo (ex.: "MORE", "BATTLE SKILL",
+"BIRTHDAY"). Esses não são texto editável e não dá para traduzir pelo patcher.
+
+---
+
 ## Como atualizar
 
 Quando sair uma versão nova (veja o [CHANGELOG](CHANGELOG.md)), baixe o arquivo novo em
