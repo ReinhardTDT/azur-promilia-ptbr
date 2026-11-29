@@ -1,5 +1,10 @@
 # Novidades
 
+## 2026.11.28.15
+
+- Compatível com a atualização de dados **ui-dialogue-20261130** do patcher: o autor reescreveu o inglês de cerca de 2.400 linhas,
+  e elas voltavam em inglês ("2058 use English fallback"). Agora voltam em português.
+
 ## 2026.11.28.14
 
 - Tela de resultado da batalha: **/Resultado** (antes "/Acerto").
