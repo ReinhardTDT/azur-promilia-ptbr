@@ -1,5 +1,13 @@
 # Novidades
 
+## 2026.11.28.18
+
+- Corrige de vez o erro **AP-CATALOG · English data needs correcting** ao aplicar a tradução ou abrir o jogo.
+  A causa era a legenda de uma fala da Sozanka no idioma dela, que o patcher exige igual à do inglês.
+- Compatível com a atualização do jogo **game-update-3330236** e com o patcher **v0.6.22**:
+  189 textos novos traduzidos (missões e masmorras de equipamento, falas novas, cartas, tutoriais) e 43 textos alterados.
+- Tradução completa: **72.213 de 72.213** textos, **0 use English fallback**.
+
 ## 2026.11.28.17
 
 - Corrige o erro **AP-CATALOG · English data needs correcting** ao aplicar a tradução ou iniciar o jogo:
