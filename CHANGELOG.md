@@ -1,5 +1,10 @@
 # Novidades
 
+## 2026.11.28.17
+
+- Corrige o erro **AP-CATALOG · English data needs correcting** ao aplicar a tradução ou iniciar o jogo:
+  6 descrições de habilidade agora usam "%" depois dos valores, como o inglês atual.
+
 ## 2026.11.28.16
 
 - Compatível com o patcher **v0.6.21** e a atualização de dados **news-20261202**: o autor reescreveu o inglês de mais

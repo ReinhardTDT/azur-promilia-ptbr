@@ -295,6 +295,10 @@ Os dados do patcher estão desatualizados para a versão do jogo que você tem. 
 3. Importe o pacote de novo: **GAME LANGUAGE → Import language pack…**
 4. Confira se aparece **0 use English fallback** e abra o jogo com **Launch game → Update and launch**.
 
+Se aparecer **AP-CATALOG** com **"0 use English fallback"** (tradução completa), baixe a versão mais nova
+do nosso pacote e importe de novo: isso acontece quando o inglês do patcher muda e o pacote antigo fica
+com algum detalhe diferente.
+
 Se o erro **AP-CATALOG** continuar depois disso, o problema é do patcher com a versão nova do jogo, e
 o nosso pacote não consegue resolver. Clique em **Copy error** e mande para o CPDD (autor do patcher)
 no Discord dele. Assim que ele corrigir, é só repetir os passos acima.
