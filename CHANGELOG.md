@@ -1,5 +1,10 @@
 # Novidades
 
+## 2026.11.28.16
+
+- Compatível com o patcher **v0.6.21** e a atualização de dados **news-20261202**: o autor reescreveu o inglês de mais
+  ~1.100 linhas, que voltavam em inglês ("3190 use English fallback"). Agora voltam em português.
+
 ## 2026.11.28.15
 
 - Compatível com a atualização de dados **ui-dialogue-20261130** do patcher: o autor reescreveu o inglês de cerca de 2.400 linhas,
