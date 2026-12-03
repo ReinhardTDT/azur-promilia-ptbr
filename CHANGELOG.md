@@ -1,5 +1,12 @@
 # Novidades
 
+## 2026.11.28.19
+
+- Compatível com a atualização de dados **kibo-genes-20261204** do patcher: o autor reescreveu o inglês de
+  ~280 descrições de genes e traços de Kibo, que voltavam em inglês ("315 use English fallback"). Agora voltam em português.
+- Descrições de Kibo que diziam "você" agora dizem **"este Kibo"** (ex.: "Quando o ataque deste Kibo acerta um inimigo…").
+- Tradução completa: **72.213 de 72.213** textos, **0 use English fallback**.
+
 ## 2026.11.28.18
 
 - Corrige de vez o erro **AP-CATALOG · English data needs correcting** ao aplicar a tradução ou abrir o jogo.
