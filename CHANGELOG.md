@@ -1,5 +1,13 @@
 # Novidades
 
+## 2026.11.28.20
+
+- Compatível com o patcher **v0.6.27** e a atualização de dados **spacing-duel-glossary-20261204**: o autor padronizou
+  nomes, ovos de Kibo, frutos e sementes no inglês, e 289 textos voltavam em inglês. Agora voltam em português.
+- Nomes padronizados como no inglês novo: **Lago Calmana** (era "Karmana") e **Helwen** (era "Herwen").
+- A árvore de Kibo agora tem um nome só: **Árvore Repleta de Estrelas** (às vezes aparecia "Árvore Frutífera Estrelada").
+- Tradução completa: **72.213 de 72.213** textos, **0 use English fallback**.
+
 ## 2026.11.28.19
 
 - Compatível com a atualização de dados **kibo-genes-20261204** do patcher: o autor reescreveu o inglês de
