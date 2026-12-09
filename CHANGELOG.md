@@ -1,5 +1,12 @@
 # Novidades
 
+## 2026.11.28.21
+
+- Compatível com a atualização do jogo **game-update-3386147**: 1602 textos voltavam em inglês. Agora voltam em português.
+- 621 textos novos traduzidos: história nova e resumos de capítulo reescritos, treino de Contra-Lâmina, ovos de Kibo, missões e itens.
+- Graus de fator como no inglês novo: **Superior** no lugar de "Bom" (Racional, Tenaz e Tenacidade).
+- Tradução completa: **72.229 de 72.229** textos, **0 use English fallback**.
+
 ## 2026.11.28.20
 
 - Compatível com o patcher **v0.6.27** e a atualização de dados **spacing-duel-glossary-20261204**: o autor padronizou
