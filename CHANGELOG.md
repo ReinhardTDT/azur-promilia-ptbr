@@ -1,5 +1,13 @@
 # Novidades
 
+## 2026.12.12
+
+- Compatível com a atualização de dados **text-fixes-20261213**: o autor reescreveu o inglês de 4393 textos (o japonês não mudou). Como a nossa tradução vem do japonês, ela já estava certa; a referência em inglês foi atualizada.
+- 17 textos novos traduzidos: falas de duelo da arena e rótulos de interface (**Próxima Gacha**, **Em Breve**).
+- Correção de exibição: o separador "·" aparecia como "\xB7" em cerca de 40 rótulos (ex.: menus de subjugação e perícias). Agora aparece certo.
+- Números grandes alinhados ao inglês em 3 textos de enredo (um deles tinha valor errado: "3.000 milhões" no lugar de "30.000.000").
+- Tradução completa: **72.244 de 72.244** textos, **0 use English fallback**.
+
 ## 2026.11.28.21
 
 - Compatível com a atualização do jogo **game-update-3386147**: 1602 textos voltavam em inglês. Agora voltam em português.
